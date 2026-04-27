@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="cancion/cancion.csproj" />
+  <Project Path="Reproductor/Reproductor.csproj" />
+</Solution>
